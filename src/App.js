@@ -1,25 +1,13 @@
 import React, { useState, useEffect } from "react";
 
 const MESSAGES = [
-  "I love you MY LOVE❤️",
-  "If I had one last breath, it would whisper your name.",
-  "You’re the best part of my today and all of my tomorrows.",
-  "You mean more to me than I could ever fully put into words.",
-  "And I'm not going anywhere; you are stuck with me.",
-  "so in every lifetime, in every universe, I’d still run toward you.",
-  "Remember I told you my life revolves around you.",
-  "I don’t ever want to lose what we have, because what we have is rare, real, and incredibly precious and specially bcz it has YOU.",
-  "You’re my favorite person, my favorite notification, my favorite voice, my favorite everything.",
-  "Sometimes I catch myself smiling for no reason, and then I realize it’s because I was thinking about you.",
-  "You’ve seen parts of me no one else has, and instead of walking away, you’ve stayed and loved me even more.",
-  "You have different level of control over me (meow).",
-  "I don't really listen to love songs my songs taste are very depressing but every love song makes sense because of you.",
-  "When I'm with you, your presence makes me completely happy(most days), I feel understood(debatable).",
-  "Your face calms me, your words stays in my head long after we talk(bure wale thoda jyada).",
-  "I don't know how but you have this beautiful way of making my world brighter.",
-  "When we have fights and we don't talk it is way very depressing.",
-  "I don't think you really understand how special you are to me.",
-  "Hiee MY FIRST CRUSH 😍",
+  "Jo dikha tujhe, vo shayad sach tha hi nhi\nMeri khamoshi ne tujhe shmjhaya hi nhi\nTere bina subha sham me woh baat hi nhi\nTere bina mere armaan, mere hi nhi\nDil me kabhi fareb ka irada rakha hi nhi\nDil-e-jaan k Dil me tere siva koi raha hi nhi\nThora or intezar 9 november ab itna dur bhi nhi\nChal lautate hai wapas, tere bina mai pura hi nhi",
+  "And you know how terrible writer I'm 😓 but ",
+  "Tune poem likhi thi",
+  "Pr tune patchup nhi bola tha",
+  "Mujhe yaad h jb tune breakup kiya tha toh I ask you to say patchup ",
+  "My one side wanted to end us\nOther side wanted to save us\nI guess you know which side won",
+  "Tere har baar ab hum alag ho gye khene par maine na han bola na naa bola",
 ];
 
 function rand(min, max) {
@@ -27,9 +15,9 @@ function rand(min, max) {
 }
 
 export default function MovingContainersApp() {
-  const BOX_W = 300;
-  const BOX_H = 150;
-  const MARGIN = 20;
+  const BOX_W = 380;
+  const BOX_H = 300;
+  const MARGIN = 120;
 
   const [boxes, setBoxes] = useState([]);
   const [hearts, setHearts] = useState([]);
@@ -93,7 +81,7 @@ export default function MovingContainersApp() {
               animationDuration: `${h.duration}s`,
             }}
           >
-            ❤️
+            ❤️‍🩹
           </div>
         ))}
       </div>
@@ -143,8 +131,8 @@ const styles = {
   box: {
     position: "absolute",
     zIndex: 2,
-    width: 300,
-    height: 150,
+    width: 380,
+    height: 300,
     background: "#ece5e5",
     color: "black",
     borderRadius: 12,
@@ -155,6 +143,10 @@ const styles = {
     userSelect: "none",
     transition: "all 500ms ease",
     boxShadow: "0 10px 25px rgba(0,0,0,0.15)",
+    whiteSpace: "pre-wrap",
+    textAlign: "center",
+    padding: "16px",
+    boxSizing: "border-box",
   },
 
   heart: {
